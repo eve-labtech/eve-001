@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form PEndaftaran RPL</title>
+    <style>
+        body {
+            background-color: rgb(79, 79, 188);
+            font-family:'Times New Roman', Times, serif
+        }
+
+        h2, h3 {
+            text-align: center;
+            color :rgb(255, 255, 255);
+        }
+
+        form {
+            background :white;
+            border-radius: 20px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            padding: 50px;
+            margin: 20px auto;
+            max-width: 490px;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        input[type="submit"] {
+            width: 28%;
+            background: rgb(139, 139, 219);
+            border-collapse: collapse;
+            background: rgb(151, 158, 223);
+        }
+
+        input[type="reset"] {
+            width: 28%;
+            background: rgb(106, 147, 194);
+            color: black;
+            cursor: pointer;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background:rgb(255, 255, 255);
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 6px;
+            text-align: center;
+        }
+
+        th {
+            background: rgb(135, 135, 219);
+            color: white;
+        }
+    </style>
+
+</head>
+<body>
+    <center><h1> FORMULIR PENDAFTARAN <br> SISWA RPL</h1></center>
+    <center><p> Silahkan Isi Formulir Dibawah Ini dengan Lengkap </p></center>
+    <hr>
+    <form action="#" method="post">
+        <label for="nis">NIS:</label><br>
+        <input type="text" id="NIS" name="NIS">
+        <br></br>
+
+        <label for="nama">Nama:</label><br>
+        <input type="text" id="Nama" name="Nama">
+        <br></br>
+
+        <label>Jenis Kelamin:</label><br>
+        <input type="radio" id="laki-laki" name="jk" value="laki-laki">
+        <label for="Laki">Laki-laki</label>
+        <input type="radio" name="jk" id="perempuan" value="perempuan">
+        <label for="perempuan">Perempuan</label>
+        <br></br>
+
+        <label for="alamat">Alamat:</label><br>
+        <input type="text" name="Alamat" id="Alamat">
+        <br></br>
+
+        <label for="kelas">Kelas:</label>
+        <select name="kelas" id="kelas">
+            <option value="X PRL 1">X RPL 1</option>
+            <option value="X PRL 2">X RPL 2</option>
+            <option value="XI PRL 1">XI RPL 1</option>
+            <option value="XI PRL 2">XI RPL 2</option>
+            <option value="XII PRL 1">XII RPL 1</option>
+            <option value="XII PRL 2">XII RPL 2</option>
+        </select>
+        <br></br>
+
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body>
+<hr>
+<body>
+   <center>
+    <h3>DATA SISWA</h3>
+    <table border="1" width="100%" cellpadding="10px" cellspacing="0">
+
+    <tr>
+        <th>No.</th>
+        <th>NIS</th>
+        <th>Nama Lengkap</th>
+        <th>Jenis Kelamin</th>
+        <th>Alamat</th>
+        <th>Kelas</th>
+    </tr>
+    <tr>
+        <td>1.</td>
+        <td>962667840</td>
+        <td>Ren Nakamura</td>
+        <td>Perempuan</td>
+        <td>Jln. Kembang Melati 3, Pasar Unik</td>
+        <td>X RPL 2</td>
+    </tr>
+    <tr>
+        <td>2.</td>
+        <td>649924181</td>
+        <td>Antara Gein</td>
+        <td>Laki-laki</td>
+        <td>Jln. Bukit tanjakan No.15</td>
+        <td>XII RPL 2</td>
+    </tr>
+    <tr>
+        <td>3.</td>
+        <td>768840342</td>
+        <td>Rachel Michelyn</td>
+        <td>Perempuan</td>
+        <td>Jln. Perumahan barat 7</td>
+        <td>XI RPL 1</td>
+    </tr>
+   </center>
+</body>
+</html>
